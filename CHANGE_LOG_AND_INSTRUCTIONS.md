@@ -18,9 +18,9 @@ The user requested three specific links:
     *   *URL:* `https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=eshively`
     *   *Note:* Originally requested as a styled button, later refined to a text link.
 2.  **"Hire Me"**
-    *   *URL:* `https://chromaglow.github.io/superlite_v2/`
+    *   *URL:* `https://ezrashivelystjarna.github.io/superlite_v2/`
 3.  **"How I made this"**
-    *   *URL:* `https://chromaglow.github.io/superlite_v2/blog/2026-02-06-outsmarting-the-impatient-a-personalized/`
+    *   *URL:* `https://ezrashivelystjarna.github.io/superlite_v2/blog/2026-02-06-outsmarting-the-impatient-a-personalized/`
 
 ### C. Layout & Design
 *   **Initial Request:** Stacked layout with a specific blue LinkedIn button.
