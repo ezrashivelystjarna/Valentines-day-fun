@@ -20,7 +20,7 @@ The user requested three specific links:
 2.  **"Hire Me"**
     *   *URL:* `https://ezrashivelystjarna.github.io/superlite_v2/`
 3.  **"How I made this"**
-    *   *URL:* `https://ezrashivelystjarna.github.io/superlite_v2/blog/2026-02-06-outsmarting-the-impatient-a-personalized/`
+    *   *URL:* `https://ezrashively.com/thinking/2026-02-06-outsmarting-the-impatient-a-personalized/`
 
 ### C. Layout & Design
 *   **Initial Request:** Stacked layout with a specific blue LinkedIn button.

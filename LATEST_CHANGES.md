@@ -569,7 +569,7 @@ async function startQuoteSequence(initialGreeting = null) {
                 <div class="meta-links">
                     <a href="https://ezrashivelystjarna.github.io/superlite_v2/" class="footer-link" target="_blank">Hire Me</a>
                     
-                    <a href="https://ezrashivelystjarna.github.io/superlite_v2/blog/2026-02-06-outsmarting-the-impatient-a-personalized/" class="footer-link" target="_blank">How I made this</a>
+                    <a href="https://ezrashively.com/thinking/2026-02-06-outsmarting-the-impatient-a-personalized/" class="footer-link" target="_blank">How I made this</a>
                     
                     <a href="https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=eshively" class="footer-link" target="_blank">Follow on LinkedIn</a>
                 </div>
