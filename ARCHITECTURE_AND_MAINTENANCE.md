@@ -105,5 +105,5 @@ function doGet(e) {
 
 ## 5. Deployment & Git
 *   **GitHub**: The repo checks in `js/app.js` but ignores `js/secrets.js`.
-*   **To Deploy**: Just push to GitHub. GitHub Pages will serve `index.html`.
+*   **To Deploy**: run `wrangler deploy` in this folder. Only the files named in `scripts/make-site.mjs` go online.
 *   **Locally**: You must have `js/secrets.js` with your URL to test.

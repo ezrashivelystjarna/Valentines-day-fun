@@ -1,0 +1,18 @@
+{
+  // The Valentine page on Cloudflare. scripts/make-site.mjs copies only what the page needs into dist/.
+  "name": "valentine",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-04-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  // Addresses carry a private ?code=, so visits are not logged.
+  "observability": { "enabled": false },
+  "build": { "command": "node scripts/make-site.mjs" },
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": ["/assets/audio/*"]
+  },
+  "routes": [{ "pattern": "valentine.ezrashively.com", "custom_domain": true }]
+}

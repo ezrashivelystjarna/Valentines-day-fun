@@ -630,7 +630,7 @@ async function startQuoteSequence(initialGreeting = null) {
                 <a href="sms:+12066599502&body=I found the hidden valentine!" class="sms-link">Tell Ezra you found his love</a>
 
                 <div class="meta-links">
-                    <a href="https://ezrashivelystjarna.github.io/superlite_v2/" class="footer-link" target="_blank">Hire Me</a>
+                    <a href="https://ezrashively.com/" class="footer-link" target="_blank">Hire Me</a>
                     
                     <a href="https://ezrashively.com/thinking/2026-02-06-outsmarting-the-impatient-a-personalized/" class="footer-link" target="_blank">How I made this</a>
                     

@@ -1,0 +1,3 @@
+# no-transform: Cloudflare must not add its own scripts to the page.
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

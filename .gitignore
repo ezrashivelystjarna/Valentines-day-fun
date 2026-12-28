@@ -3,3 +3,7 @@ js/secrets.js
 valentine_codes*.csv
 valentine_codes*.xlsx
 valentine_upload*.csv
+
+dist/
+.wrangler/
+_for-ezra/

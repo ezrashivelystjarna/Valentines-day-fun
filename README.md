@@ -5,7 +5,7 @@
 ## 📖 Project Overview
 This is a Single Page Application (SPA) designed to be triggered by an NFC tag. It features a "Date Gate" (locks before Feb 14), a cinematic "Glitch" intro, and a personalized "Reveal" phase with music and quotes.
 
-**Live Demo:** [https://ezrashivelystjarna.github.io/Valentines-day-fun/](https://ezrashivelystjarna.github.io/Valentines-day-fun/)
+**Live Demo:** [https://valentine.ezrashively.com/](https://valentine.ezrashively.com/)
 
 ---
 
@@ -37,8 +37,8 @@ This is a Single Page Application (SPA) designed to be triggered by an NFC tag. 
 
 | Goal | URL Parameters | Full Link (Click to Test) |
 | :--- | :--- | :--- |
-| **Force Unlock** | `?debug=true&reset=true` | [Click Here](https://ezrashivelystjarna.github.io/Valentines-day-fun/?debug=true&reset=true) <br> *Simulates a user's FIRST unlocked visit.* |
-| **Test Return Visit** | `?debug=true` | [Click Here](https://ezrashivelystjarna.github.io/Valentines-day-fun/?debug=true) <br> *Simulates a RETURNING user.* |
+| **Force Unlock** | `?debug=true&reset=true` | [Click Here](https://valentine.ezrashively.com/?debug=true&reset=true) <br> *Simulates a user's FIRST unlocked visit.* |
+| **Test Return Visit** | `?debug=true` | [Click Here](https://valentine.ezrashively.com/?debug=true) <br> *Simulates a RETURNING user.* |
 | **Reset Memory** | `?reset=true` | Clears the "visited" flag from your browser. |
 
 > **Note:** `debug=true` ignores the date check.
